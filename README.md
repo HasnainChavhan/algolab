@@ -1,4 +1,8 @@
-# 🧩 LeetCode Solutions in Python
+# AlgoLab — Python Algorithms & LeetCode Solutions
+
+**Portfolio scope:** Practice repository with deterministic automated tests; no server required.
+
+[Project directory](https://hasnainchavhan.github.io/#projects) · [Deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://python.org)
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com)
