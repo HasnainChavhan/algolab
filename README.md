@@ -1,10 +1,9 @@
 # 🧩 LeetCode Solutions in Python
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://python.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com)
 
-Production-grade Python 3 implementations for curated LeetCode problems (Easy, Medium, Hard), complete with docstrings, typing hints, approach explanations, unit tests (`pytest`), and optimal **Time & Space Complexity analysis**.
+Python 3 implementations for curated LeetCode problems (Easy, Medium, Hard), complete with docstrings, typing hints, approach explanations, unit tests (`pytest`), and optimal **Time & Space Complexity analysis**.
 
 ---
 
@@ -42,10 +41,14 @@ Production-grade Python 3 implementations for curated LeetCode problems (Easy, M
 
 ## 🛠️ Testing
 
-All solutions include inline unit test suits using `pytest`.
+Inline tests are collected from solution modules using `pytest.ini`. CI runs on Python 3.10 and 3.12.
 
 To run tests across all solutions:
 ```bash
 pip install pytest
-pytest
+python -m pytest -q
 ```
+
+## Additional practice: greedy optimization
+
+- [Evenly spaced positions](greedy/evenly_spaced_positions.py): sorted matching and median absolute deviation; brute-force cross-check for small inputs.
