@@ -1,5 +1,9 @@
 # AlgoLab — Python Algorithms & LeetCode Solutions
 
+[**Trace insertion sort in your browser**](https://hasnainchavhan.github.io/tools/?app=algolab) · [Browser source](https://github.com/HasnainChavhan/HasnainChavhan.github.io/tree/main/tools)
+
+Enter 2–40 integers, step through comparisons and shifts, then download the trace as JSON. The browser visualization uses insertion sort and supports duplicate and negative values.
+
 A Python algorithm reference organized by problem-solving pattern, with complexity notes and deterministic regression tests for representative solutions.
 
 **Current status:** Practice repository with deterministic automated tests; no server required.
